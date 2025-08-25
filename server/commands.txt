@@ -1,0 +1,118 @@
+>pm2 start server.js --name attendance-api
+
+
+ >pm2 start server.js
+
+
+
+
+
+
+Sure! Here's a **simple step-by-step guide** to build your **Flutter app using Codemagic**, for both Android (`.apk`) and iOS (`.ipa`) if needed.
+
+---
+
+## 🚀 Steps to Build Flutter App with Codemagic
+
+---
+
+### ✅ **STEP 1: Push Your Flutter Project to GitHub**
+
+If your project is not yet on GitHub, run this in your terminal:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/<your-username>/<your-repo>.git
+git push -u origin master
+```
+
+---
+
+### ✅ **STEP 2: Sign In to Codemagic**
+
+1. Go to 👉 [https://codemagic.io](https://codemagic.io)
+2. Click **Sign in with GitHub**
+3. Authorize Codemagic to access your GitHub repositories
+
+---
+
+### ✅ **STEP 3: Connect Your Repository**
+
+1. After login, you will see your GitHub repositories
+2. Find your **Flutter project repo**
+3. Click **Set up build**
+
+---
+
+### ✅ **STEP 4: Configure the Build Settings**
+
+#### 🔧 Basic Configuration:
+
+* Platform: ✅ Android (and ✅ iOS if needed)
+* Branch: `master` or the branch you pushed
+* Workflow: Use **Flutter workflow**
+* Select: **"Use Flutter version"** (usually Codemagic auto detects it)
+
+#### 📦 For Android:
+
+* Codemagic will automatically build `.apk` and `.aab` (for Play Store)
+
+#### 🍎 For iOS:
+
+To generate `.ipa`, you need:
+
+* Apple Developer Account
+* Upload:
+
+  * `.p12` certificate file
+  * Provisioning profile
+  * App Store Connect API key
+
+(You can skip iOS if you only want Android.)
+
+---
+
+### ✅ **STEP 5: Start the Build**
+
+1. Click **Start your first build**
+2. Wait for build to complete (1–5 mins depending on app size)
+
+---
+
+### ✅ **STEP 6: Download Your Build**
+
+* Once done, you'll get:
+
+  * ✅ `.apk` or `.aab` for Android
+  * ✅ `.ipa` for iOS (if iOS config is complete)
+* Click **Artifacts** → download your build
+
+---
+
+### ✅ OPTIONAL: Use `codemagic.yaml` for CI/CD
+
+You can automate builds using a `codemagic.yaml` file in your project. Let me know if you want help creating this file.
+
+---
+
+## ✅ Summary
+
+| Step | Description               |
+| ---- | ------------------------- |
+| 1    | Push project to GitHub    |
+| 2    | Login to Codemagic.io     |
+| 3    | Connect repo & configure  |
+| 4    | Enable Android/iOS builds |
+| 5    | Start build               |
+| 6    | Download `.apk` / `.ipa`  |
+
+---
+
+Let me know:
+
+* Are you building for Android only or both Android and iOS?
+* Do you need help with uploading iOS signing files?
+
+I can walk you through that part next if needed.
